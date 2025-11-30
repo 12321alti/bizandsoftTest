@@ -1,0 +1,2 @@
+Ошибка: Bad request
+Код ошибки: 400https://log1438.amocrm.ru/api/v4/contacts
